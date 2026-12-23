@@ -6,3 +6,6 @@ I'm learning Git and GitHub.
 - How to create a repository
 - How to clone it
 - How to commit and push
+
+## My goals
+- Learn branches and pull requests
