@@ -3,22 +3,50 @@
 <title>My Portfolio</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  body { font-family: Arial, sans-serif; background: #0d1117;
-         color: #e6edf3; line-height: 1.6; margin: 0;
-         padding: 40px 16px; }
-  main { max-width: 600px; margin: 0 auto; padding: 32px;
-         background: #161b22; border: 1px solid #30363d;
-         border-radius: 12px; }
-  h1 { color: #58a6ff; margin-top: 0; }
-  a { color: #79c0ff; }
-  li { margin-bottom: 8px; }
+  body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6;
+         background: #0d1117; color: #e6edf3; }
+  header { text-align: center; padding: 64px 16px; color: #fff;
+           background: linear-gradient(135deg, #1f6feb, #8957e5); }
+  h1 { margin: 0; font-size: 2.5rem; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 16px; }
+  .tag { display: inline-block; padding: 4px 12px; margin: 4px;
+         border: 1px solid #58a6ff; border-radius: 20px; }
+  .card { display: block; padding: 16px 20px; margin-bottom: 16px;
+          background: #161b22; border: 1px solid #30363d;
+          border-radius: 12px; color: inherit; text-decoration: none;
+          transition: 0.2s; }
+  .card:hover { border-color: #58a6ff; transform: translateY(-4px); }
+  .card h3 { margin: 0; color: #58a6ff; }
+  .card p { margin: 4px 0 0; }
+  footer { text-align: center; padding: 24px; }
+  footer a { color: #58a6ff; }
 </style>
-<h1>Hi, I'm Howi</h1>
-<p>I study Computer Systems and Networking.</p>
-<p><a href="https://github.com/HowiCZZ">My GitHub</a></p>
-<h2>Projects</h2>
-<ul>
-  <li>Git practice: branches, merge conflicts and pull requests</li>
-  <li><a href="https://github.com/HowiCZZ/network-checker">Network checker</a>: a Python ping tool</li>
-  <li><a href="https://github.com/HowiCZZ/subnet-calculator">Subnet calculator</a>: network details from an IP and prefix</li>
-</ul>
+
+<header>
+  <h1>👋 Hi, I'm Howi</h1>
+  <p>Computer Systems and Networking student</p>
+</header>
+
+<main>
+  <h2>Skills</h2>
+  <span class="tag">Networking</span>
+  <span class="tag">Python</span>
+  <span class="tag">Git &amp; GitHub</span>
+  <span class="tag">HTML &amp; CSS</span>
+
+  <h2>Projects</h2>
+  <a class="card" href="https://github.com/HowiCZZ/network-checker">
+    <h3>📡 Network Checker</h3>
+    <p>A Python tool that pings hosts and logs the results.</p>
+  </a>
+  <a class="card" href="https://github.com/HowiCZZ/subnet-calculator">
+    <h3>🧮 Subnet Calculator</h3>
+    <p>Network details from an IP address and prefix.</p>
+  </a>
+  <a class="card" href="https://github.com/HowiCZZ/my-first-repo">
+    <h3>🌿 Git Practice</h3>
+    <p>Branches, merge conflicts and pull requests.</p>
+  </a>
+</main>
+
+<footer><a href="https://github.com/HowiCZZ">My GitHub</a></footer>
