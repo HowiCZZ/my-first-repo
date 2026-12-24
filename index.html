@@ -15,7 +15,7 @@
       --text: #e6edf3;
       --muted: #8b949e;
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -106,7 +106,7 @@
 
 <header>
   <h1>Hi, I'm Howi</h1>
-  <p>Computer Systems &amp; Networking Student • Aspiring Cybersecurity Specialist</p>
+  <p>Computer Systems &amp; Networking Student &bull; Aspiring Cybersecurity Specialist</p>
   <div class="btn-row">
     <a class="btn btn-primary" href="#projects">View Projects</a>
     <a class="btn btn-outline" href="https://github.com/HowiCZZ">GitHub Profile</a>
@@ -126,21 +126,21 @@
 
   <h2 id="projects">Projects</h2>
   <div class="projects-grid">
-    <a class="card" href="https://github.com/HowiCZZ/file-integrity-checker">
+    <a class="card" href="https://github.com/HowiCZZ/my-first-repo">
       <div>
-        <h3>🛡️ File Integrity Checker</h3>
-        <p>Snapshots SHA-256 hashes and detects modified, added, or removed files against a baseline.</p>
+        <h3>Git Practice</h3>
+        <p>Hands-on repo covering branching, merge conflicts, pull requests, and reverts.</p>
       </div>
       <div class="meta">
-        <span class="badge">Python</span>
-        <span class="badge">SHA-256</span>
-        <span class="badge">CLI</span>
+        <span class="badge">Git</span>
+        <span class="badge">GitHub</span>
+        <span class="badge">Pages</span>
       </div>
     </a>
 
     <a class="card" href="https://github.com/HowiCZZ/password-checker">
       <div>
-        <h3>🔐 Password Strength &amp; Breach Checker</h3>
+        <h3>Password Strength &amp; Breach Checker</h3>
         <p>Estimates password entropy and checks known breaches privately via k-anonymity.</p>
       </div>
       <div class="meta">
@@ -150,21 +150,9 @@
       </div>
     </a>
 
-    <a class="card" href="https://github.com/HowiCZZ/port-checker">
-      <div>
-        <h3>🔌 Port Checker</h3>
-        <p>Scans common TCP ports on a host and maps open/closed states to service names.</p>
-      </div>
-      <div class="meta">
-        <span class="badge">Python</span>
-        <span class="badge">Sockets</span>
-        <span class="badge">TCP</span>
-      </div>
-    </a>
-
     <a class="card" href="https://github.com/HowiCZZ/network-checker">
       <div>
-        <h3>📡 Network Checker</h3>
+        <h3>Network Checker</h3>
         <p>Pings a configurable host list from a file and logs timestamped reachability results.</p>
       </div>
       <div class="meta">
@@ -174,9 +162,21 @@
       </div>
     </a>
 
+    <a class="card" href="https://github.com/HowiCZZ/port-checker">
+      <div>
+        <h3>Port Checker</h3>
+        <p>Scans common TCP ports on a host and maps open/closed states to service names.</p>
+      </div>
+      <div class="meta">
+        <span class="badge">Python</span>
+        <span class="badge">Sockets</span>
+        <span class="badge">TCP</span>
+      </div>
+    </a>
+
     <a class="card" href="https://github.com/HowiCZZ/subnet-calculator">
       <div>
-        <h3>🧮 Subnet Calculator</h3>
+        <h3>Subnet Calculator</h3>
         <p>Calculates network, broadcast, subnet mask, and usable hosts from an IPv4 CIDR prefix.</p>
       </div>
       <div class="meta">
@@ -186,22 +186,22 @@
       </div>
     </a>
 
-    <a class="card" href="https://github.com/HowiCZZ/my-first-repo">
+    <a class="card" href="https://github.com/HowiCZZ/file-integrity-checker">
       <div>
-        <h3>🌿 Git Practice</h3>
-        <p>Hands-on repo covering branching, merge conflicts, pull requests, and reverts.</p>
+        <h3>File Integrity Checker</h3>
+        <p>Snapshots SHA-256 hashes and detects modified, added, or removed files against a baseline.</p>
       </div>
       <div class="meta">
-        <span class="badge">Git</span>
-        <span class="badge">GitHub</span>
-        <span class="badge">Pages</span>
+        <span class="badge">Python</span>
+        <span class="badge">SHA-256</span>
+        <span class="badge">CLI</span>
       </div>
     </a>
   </div>
 </main>
 
 <footer>
-  Built by Howi • <a href="https://github.com/HowiCZZ">github.com/HowiCZZ</a>
+  Built by Howi &bull; <a href="https://github.com/HowiCZZ">github.com/HowiCZZ</a>
 </footer>
 
 </body>
